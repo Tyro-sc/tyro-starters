@@ -1,11 +1,11 @@
 version: 2
 updates:
   - package-ecosystem: maven
-    directory: "/junit5-cucumber-webdrivermanager"
+    directory: "/junit6-cucumber-webdrivermanager"
     schedule:
       interval: daily
 
   - package-ecosystem: maven
-    directory: "/junit5-webdrivermanager"
+    directory: "/junit6-webdrivermanager"
     schedule:
       interval: daily
