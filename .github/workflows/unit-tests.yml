@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        module: [junit5-cucumber-webdrivermanager, junit5-webdrivermanager]
+        module: [junit6-cucumber-webdrivermanager, junit6-webdrivermanager]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v3
