@@ -4,7 +4,7 @@
 [![Java 17+](https://img.shields.io/badge/Java-17%2B-blue.svg)](https://adoptium.net/)
 [![Groovy 6](https://img.shields.io/badge/Groovy-6.0.2-4298B8.svg)](https://groovy-lang.org/)
 [![Tyro 1.8.0](https://img.shields.io/badge/Tyro-1.8.0-2ea44f.svg)](https://github.com/Tyro-sc/tyro)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-green.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-green.svg)](./LICENSE)
 
 # Tyro Starters
 
@@ -172,7 +172,7 @@ Feature: My Feature
 
 1. **Copy** either `junit6-webdrivermanager` or `junit6-cucumber-webdrivermanager` into your own repository.
 2. **Update `pom.xml`** with your project's `groupId`, `artifactId`, `version`, and `name`.
-3. **Point to your application** by replacing `https://tyro-sc.github.io/tyro-starters/` in `LoginPageTest.groovy` or `StepDefinitions.groovy`.
+3. **Point to your application** by replacing the demo URL (`https://tyro-sc.github.io/tyro-starters/` in `LoginPageTest.groovy`, or `https://tyro-sc.github.io/tyro-starters` in `StepDefinitions.groovy`).
 4. **Customize Tyro** (e.g., wait timeout or custom component packages) inside `WebBundle.init(webDriver) { ... }` in `TyroExtension.groovy` or `Hooks.groovy`:
 
    ```groovy
@@ -192,4 +192,4 @@ Feature: My Feature
 
 ## License
 
-Tyro and its starter templates are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Tyro and its starter templates are licensed under the [Apache License 2.0](./LICENSE).
